@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:00.600 --> 00:00:08.171
+In this study, PhysBridge connects a wave to a rapid turn and back, by generating the motion between skills.
+
+00:00:10.600 --> 00:00:17.301
+Without physical preparation, a skill switch can fail because momentum and contact do not match.
+
+00:00:18.600 --> 00:00:23.649
+Our goal is to reach a selected state in the next skill and continue its motion.
+
+00:00:23.849 --> 00:00:27.113
+Four recent frames provide the starting context.
+
+00:00:28.600 --> 00:00:34.425
+A flow model proposes bridges and candidates guided by the target motion's history.
+
+00:00:34.625 --> 00:00:37.995
+A PPO tracker executes the full chain.
+
+00:00:38.195 --> 00:00:40.606
+We learn from successful candidates.
+
+00:00:40.806 --> 00:00:45.371
+Non-falling rollouts are relabeled with the states actually reached.
+
+00:00:45.571 --> 00:00:48.942
+Generator and tracker are updated alternately.
+
+00:00:50.600 --> 00:00:54.376
+Three methods succeed on this easier squat-recovery entry.
+
+00:00:55.400 --> 00:00:59.707
+Here, PhysBridge completes the jump while the alternatives fail.
+
+00:01:01.100 --> 00:01:04.233
+For the kick, PhysBridge first removes momentum.
+
+00:01:04.433 --> 00:01:06.140
+The alternatives fail.
+
+00:01:07.900 --> 00:01:14.035
+For a change in heading, PhysBridge matches the required velocity and continues jogging.
+
+00:01:14.800 --> 00:01:19.209
+PhysBridge also completes the transition into a forward jump.
+
+00:01:19.700 --> 00:01:28.191
+Alternating training reaches eighty-seven percent jump-entry success in the paper, outperforming updates to either model alone.
+
+00:01:28.700 --> 00:01:34.289
+Execution feedback teaches crouching and take-off before the selected jump state.
+
+00:01:35.200 --> 00:01:38.571
+We connect three skills, starting with slow jogging.
+
+00:01:38.771 --> 00:01:43.571
+We show the full acceleration, then rewind to select its entry state.
+
+00:01:43.771 --> 00:01:46.821
+Finally, we transition into fast jogging.
+
+00:01:47.700 --> 00:01:50.879
+The first bridge builds momentum into that state.
+
+00:01:51.079 --> 00:01:55.953
+After the acceleration burst, a second bridge connects to fast jogging.
+
+00:01:57.100 --> 00:02:01.804
+For a standing target, the bridge removes momentum and settles to rest.
+
+00:02:02.400 --> 00:02:08.118
+Bridges connect CMU mummy walking to jumping jacks, and cross-stepping to bowing.
+
+00:02:09.700 --> 00:02:15.839
+The starting skill can also be a rhythmic dance or a wave, bridging into lifting or squatting.
+
+00:02:16.500 --> 00:02:19.721
+The planned jump transfers directly to G1.
+
+00:02:20.900 --> 00:02:28.249
+On G1, generated bridges connect bowing, waving, and rapid turning in one continuous sequence.
+
+00:02:32.200 --> 00:02:37.719
+The same deployed policy connects squatting, punching, jumping jacks, and bowing.
+
+00:02:43.500 --> 00:02:48.100
+A jumping twist transfers rapid changes in body orientation.
+
+00:02:48.800 --> 00:02:51.829
+Each pair shows simulation and G1.
+
+00:02:52.029 --> 00:02:56.555
+Both pause at the selected entry state, then continue the next skill.
+
+00:02:56.755 --> 00:03:01.299
+For sequences with several skills, this repeats at every transition.
+
+00:03:04.100 --> 00:03:11.835
+By preparing the body for a selected state, PhysBridge connects humanoid skills in simulation and on G1.
